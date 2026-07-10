@@ -1,0 +1,89 @@
+CREDIT SCORE GUIDELINES
+========================
+
+Credit Score Ranges and Implications:
+
+Excellent (800-850):
+- Guaranteed loan approval
+- Lowest interest rates
+- Maximum loan amount eligibility
+- Minimal documentation requirements
+- Priority processing
+
+Very Good (750-799):
+- High probability of approval
+- Competitive interest rates
+- Standard loan amounts
+- Normal documentation requirements
+- Standard processing time
+
+Good (700-749):
+- Good approval chances
+- Standard interest rates
+- Standard loan amounts
+- Full documentation required
+- Standard processing time
+
+Fair (650-699):
+- Moderate approval chances
+- Higher interest rates
+- Reduced loan amounts
+- Additional documentation required
+- Extended processing time
+- May require co-applicant or guarantor
+
+Poor (550-649):
+- Low approval probability
+- Very high interest rates
+- Significantly reduced loan amounts
+- Extensive documentation required
+- Strict scrutiny
+- Co-applicant/guarantor mandatory
+
+Very Poor (300-549):
+- Loan rejection likely
+- Not eligible for standard loans
+- May consider secured loans only
+- Credit repair required before loan application
+
+Factors Affecting Credit Score:
+1. Payment History (35% weight)
+   - On-time payments improve score
+   - Late payments negatively impact score
+   - Default严重 damages score
+
+2. Credit Utilization (30% weight)
+   - Keep utilization below 30%
+   - High utilization lowers score
+   - Pay off balances regularly
+
+3. Credit Age (15% weight)
+   - Longer credit history helps
+   - Maintain old accounts
+   - Avoid opening too many new accounts
+
+4. Credit Mix (10% weight)
+   - Mix of loan types helps
+   - Secured and unsecured loans
+   - Credit cards and installment loans
+
+5. New Credit Inquiries (10% weight)
+   - Too many inquiries hurt score
+   - Limit loan applications
+   - Space out credit applications
+
+Credit Score Improvement Tips:
+- Pay all bills on time
+- Reduce credit card balances
+- Maintain low credit utilization
+- Keep old accounts open
+- Avoid too many credit applications
+- Dispute errors on credit report
+- Become an authorized user
+- Use credit monitoring services
+
+Credit Bureau Contact:
+- CIBIL: www.cibil.com
+- Equifax: www.equifax.in
+- Experian: www.experian.in
+- CRIF High Mark: www.crifhighmark.com

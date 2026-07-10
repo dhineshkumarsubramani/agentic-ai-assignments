@@ -1,0 +1,54 @@
+HOME LOAN POLICY
+=================
+
+Eligibility Criteria:
+- Minimum Age: 21 years
+- Maximum Age: 65 years at loan maturity
+- Minimum Monthly Salary: ₹40,000
+- Minimum Credit Score: 700
+- Employment Stability: Minimum 3 years in current employment
+- Loan Amount: Up to 85% of property value (maximum ₹5 crores)
+
+Loan-to-Value Ratio:
+- Up to ₹30 lakhs: 90% of property value
+- ₹30-75 lakhs: 80% of property value
+- Above ₹75 lakhs: 75% of property value
+
+Interest Rates:
+- Credit Score 750+: 8.5% p.a.
+- Credit Score 700-749: 9.0% p.a.
+- Credit Score 650-699: 10.0% p.a. (with higher down payment)
+
+Loan Tenure:
+- Minimum: 5 years
+- Maximum: 30 years
+
+Processing Fees:
+- 0.5% of loan amount + GST
+- Minimum: ₹5,000
+- Maximum: ₹25,000
+
+Documentation Required:
+- Identity Proof (Aadhaar/PAN/Passport)
+- Address Proof (Utility bills/Passport)
+- Income Proof (Salary slips for last 6 months)
+- Bank Statements (last 12 months)
+- Employment Certificate
+- Property Documents
+- Title Deed
+- Approved Building Plan
+- NOC from Society/Builder
+- Photographs
+
+Special Conditions:
+- Self-employed individuals require minimum 5 years of business continuity
+- Property must be approved by bank's legal team
+- Insurance mandatory for property
+- Prepayment charges: Nil after 12 months
+- Late payment penalty: 2% per month on overdue amount
+
+Repayment:
+- EMI deducted automatically from registered bank account
+- Grace period: 10 days from due date
+- Bounce charges: ₹750 per instance
+- Tax benefits available under Section 24(b) and 80C
